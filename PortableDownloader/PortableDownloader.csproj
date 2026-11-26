@@ -1,7 +1,7 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <TargetFramework>netstandard2.1</TargetFramework>
+    <TargetFramework>net11.0</TargetFramework>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <Authors>Mohammad Nikravan</Authors>
     <Version>1.0.0</Version>
@@ -13,7 +13,6 @@
 
   <ItemGroup>
     <PackageReference Include="PortableStorage" Version="1.2.70" />
-    <PackageReference Include="System.Text.Json" Version="8.0.4" />
   </ItemGroup>
 
 </Project>
